@@ -1,0 +1,2 @@
+ALL DEBUG DISPLAY TESTS PASSED
+..\tb\tb_debug_display.v:56: $finish called at 9000 (1ps)

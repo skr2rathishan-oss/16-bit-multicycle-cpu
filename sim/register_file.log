@@ -1,0 +1,8 @@
+Reset completed
+Written R1 = 10
+Written R2 = 5
+READ TEST PASSED
+DEBUG READ PASSED
+RESET TEST PASSED
+ALL TESTS PASSED
+..\tb\tb_register_file.v:104: $finish called at 56000 (1ps)

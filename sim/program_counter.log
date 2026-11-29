@@ -1,0 +1,5 @@
+INCREMENT PASSED
+HOLD PASSED
+JUMP PASSED
+ALL PC TESTS PASSED
+..\tb\tb_program_counter.v:85: $finish called at 66000 (1ps)

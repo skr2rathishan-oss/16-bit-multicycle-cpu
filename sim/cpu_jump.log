@@ -1,0 +1,2 @@
+ALL CPU JMP TESTS PASSED
+..\tb\tb_cpu_jump.v:35: $finish called at 106000 (1ps)

@@ -1,0 +1,9 @@
+VCD info: dumpfile ../sim/spec_example.vcd opened for output.
+R1 TEST PASSED
+R2 TEST PASSED
+ALU RESULT TEST PASSED
+MEMORY STORE TEST PASSED
+HALT INSTRUCTION PASSED
+HALT HOLD PASSED
+ALL CPU TESTS PASSED
+..\tb\tb_cpu.v:94: $finish called at 226000 (1ps)

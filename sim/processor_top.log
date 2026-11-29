@@ -1,0 +1,2 @@
+ALL PROCESSOR TOP TESTS PASSED
+..\tb\tb_processor_top.v:73: $finish called at 676000 (1ps)

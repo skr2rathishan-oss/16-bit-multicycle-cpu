@@ -1,5 +1,7 @@
 # Nexys A7-100T pins adapted from Digilent's official Master XDC.
 # https://github.com/Digilent/digilent-xdc/blob/master/Nexys-A7-100T-Master.xdc
+set_property CFGBVS VCCO [current_design]
+set_property CONFIG_VOLTAGE 3.3 [current_design]
 set_property -dict { PACKAGE_PIN E3 IOSTANDARD LVCMOS33 } [get_ports CLK100MHZ]
 create_clock -name sys_clk -period 10.000 [get_ports CLK100MHZ]
 
